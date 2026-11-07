@@ -22,10 +22,17 @@ Aplikacja nie wymaga konta ani logowania. To, co w niej zapisujesz, przechowujem
 - intencje modlitewne,
 - postępy nowenn i różańca,
 - zobowiązania i spotkania formacji (Equipes Notre-Dame),
-- ulubione modlitwy, zaznaczenia w Piśmie Świętym i notatki z lectio divina,
+- ulubione modlitwy, zaznaczenia w Piśmie Świętym, notatki z lectio divina i notatki po modlitwie,
+- serie pierwszych piątków i sobót,
 - ustawienia, w tym godziny przypomnień.
 
 Nie mamy do tych danych dostępu. Przypomnienia są planowane w telefonie i nie przechodzą przez nasz serwer. Jeśli masz włączoną kopię zapasową systemu (iCloud lub Google), te dane mogą się w niej znaleźć na zasadach Apple lub Google. Usunięcie Aplikacji usuwa je z urządzenia.
+
+## iCloud (iOS)
+
+Jeśli korzystasz na iPhonie z iCloud, Aplikacja synchronizuje powyższe dane między Twoimi urządzeniami przez Twoje prywatne konto iCloud (Apple CloudKit). Są tam zapisane w Twojej prywatnej bazie danych, do której nie mamy dostępu; przetwarza je Apple na swoich zasadach. Synchronizację wyłączysz w Ustawieniach iPhone’a (Apple ID › iCloud).
+
+**Wspólne intencje.** Możesz zaprosić współmałżonka do wspólnej listy intencji. Zaproszenie i lista są przechowywane w Twoim iCloud i udostępniane przez Apple tylko osobom, które zaprosisz: widzą one treść wspólnych intencji, a Ty widzisz to, co one dodadzą. Nie mamy do nich dostępu. W każdej chwili możesz przestać udostępniać listę, a osoba zaproszona może ją opuścić; wtedy wspólne intencje znikają z jej urządzenia. Twoje prywatne intencje („Moje”) nigdy nie są udostępniane.
 
 ## Co trafia do internetu
 

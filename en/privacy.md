@@ -23,10 +23,17 @@ The App does not require an account or sign-in. What you save in it is stored on
 - prayer intentions,
 - novena and rosary progress,
 - formation commitments and meetings (Equipes Notre-Dame),
-- favourite prayers, highlights in Holy Scripture and lectio divina notes,
+- favourite prayers, highlights in Holy Scripture, lectio divina notes and notes after prayer,
+- first Friday and first Saturday series,
 - settings, including reminder times.
 
 We have no access to this data. Reminders are scheduled on the phone and do not pass through our server. If you have system backup turned on (iCloud or Google), this data may be included in it under Apple’s or Google’s terms. Deleting the App removes it from the device.
+
+## iCloud (iOS)
+
+If you are signed in to iCloud on your iPhone, the App syncs the data above between your devices through your private iCloud account (Apple CloudKit). It is stored in your private database, which we cannot access; Apple processes it under its own terms. You can turn syncing off in the iPhone Settings (Apple ID › iCloud).
+
+**Shared intentions.** You can invite your spouse to a shared list of intentions. The invitation and the list are kept in your iCloud and shared by Apple only with the people you invite: they see the content of the shared intentions, and you see what they add. We cannot access them. You can stop sharing the list at any time, and an invited person can leave it; the shared intentions then disappear from their device. Your private intentions ("Mine") are never shared.
 
 ## What goes to the internet
 
