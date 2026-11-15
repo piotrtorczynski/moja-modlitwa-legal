@@ -10,4 +10,4 @@ Strona aplikacji Moja Modlitwa (iOS, Android) z polityką prywatności i regulam
 
 Te adresy są podane w obu aplikacjach i w sklepach — nie zmieniaj ścieżek.
 
-Zrzuty ekranu na stronie nie pokazują tekstu Biblii Tysiąclecia, dopóki nie ma licencji Pallottinum.
+Biblia Tysiąclecia jest na licencji Pallottinum (W-41/2026): gdzie widać jej tekst (zrzut Biblii), w stopce musi zostać nota „Copyright by Pallottinum – Biblia Tysiąclecia wyd. IV”.
