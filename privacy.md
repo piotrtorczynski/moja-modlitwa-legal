@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Polityka prywatności
 
-Obowiązuje od: 10 października 2026 r.
+Obowiązuje od: 17 listopada 2026 r.
 
 Ta polityka opisuje, jakie dane przetwarza aplikacja **Moja Modlitwa** na iOS i Androida („Aplikacja”) oraz po co.
 
@@ -21,7 +21,7 @@ Aplikacja nie wymaga konta ani logowania. To, co w niej zapisujesz, przechowujem
 
 - intencje modlitewne,
 - postępy nowenn i różańca,
-- zobowiązania i spotkania formacji (Equipes Notre-Dame),
+- zobowiązania i spotkania formacji (Equipes Notre-Dame, Domowy Kościół),
 - ulubione modlitwy, zaznaczenia w Piśmie Świętym, notatki z lectio divina i notatki po modlitwie,
 - serie pierwszych piątków i sobót,
 - ustawienia, w tym godziny przypomnień.
@@ -32,7 +32,27 @@ Nie mamy do tych danych dostępu. Przypomnienia są planowane w telefonie i nie 
 
 Jeśli korzystasz na iPhonie z iCloud, Aplikacja synchronizuje powyższe dane między Twoimi urządzeniami przez Twoje prywatne konto iCloud (Apple CloudKit). Są tam zapisane w Twojej prywatnej bazie danych, do której nie mamy dostępu; przetwarza je Apple na swoich zasadach. Synchronizację wyłączysz w Ustawieniach iPhone’a (Apple ID › iCloud).
 
-**Wspólne intencje.** Możesz zaprosić współmałżonka do wspólnej listy intencji. Zaproszenie i lista są przechowywane w Twoim iCloud i udostępniane przez Apple tylko osobom, które zaprosisz: widzą one treść wspólnych intencji, a Ty widzisz to, co one dodadzą. Nie mamy do nich dostępu. W każdej chwili możesz przestać udostępniać listę, a osoba zaproszona może ją opuścić; wtedy wspólne intencje znikają z jej urządzenia. Twoje prywatne intencje („Moje”) nigdy nie są udostępniane.
+Wspólne intencje małżonków nie są już udostępniane przez iCloud: od wersji 1.5 przechodzą przez połączenie opisane niżej. Lista udostępniona wcześniej przez iCloud zostaje przeniesiona, gdy połączycie się w Aplikacji.
+
+## Połączenie z małżonkiem i ekipą
+
+Ta część dotyczy tylko osób, które same połączą się w Aplikacji z małżonkiem albo z ekipą lub kręgiem (Profil › Formacja). Bez tego nic z niej nie dotyczy.
+
+**Co przechowujemy.** Żeby małżonkowie i ekipa widzieli to samo na swoich telefonach, także między iPhone’em a Androidem, na naszym serwerze zapisujemy:
+
+- imię, które podasz, i wybrany ruch (END lub DK),
+- przynależność do pary, ekipy lub kręgu,
+- wspólne terminy formacji (data, notatka, kto zaplanował),
+- wspólne zaznaczenia zobowiązań, np. modlitwy małżeńskiej (dzień i kto zaznaczył),
+- wspólne intencje małżonków (treść i kto dodał).
+
+Aplikacja zakłada przy tym anonimowe konto: losowy identyfikator bez adresu e-mail, numeru telefonu ani hasła. Twoje prywatne intencje, notatki i pozostałe postępy nadal zostają tylko w telefonie i w Twoim iCloud.
+
+**Kto to widzi.** Wspólne terminy, zaznaczenia i intencje widzi tylko połączona para, a terminy ekipy i imiona – tylko członkowie tej ekipy lub kręgu. My nie przeglądamy tych danych; mamy do nich dostęp technicznie, jako administrator serwera, i korzystamy z niego tylko wtedy, gdy trzeba naprawić błąd albo spełnić Twoją prośbę.
+
+**Gdzie.** Dane przechowuje dla nas usługa Supabase na serwerach w Irlandii (Unia Europejska).
+
+**Jak długo.** Gdy oboje małżonkowie się rozłączą, para i wszystkie jej wspólne dane są usuwane. Gdy rozłączy się jedna osoba, wspólne dane zostają u drugiej. Usunięcie ekipy usuwa jej terminy. Usunięte wpisy kasujemy ostatecznie po 90 dniach, a anonimowe konta, które od 30 dni nie należą do żadnej pary ani ekipy, usuwamy automatycznie. Jeśli chcesz, żebyśmy usunęli Twoje dane od razu, napisz do nas.
 
 ## Co trafia do internetu
 
@@ -55,13 +75,15 @@ W Profilu możesz napisać do nas, zaproponować zmianę lub zgłosić błąd. A
 
 ## Podstawa prawna
 
+Dane połączenia z małżonkiem i ekipą przetwarzamy, żeby świadczyć usługę, o którą prosisz, łącząc się w Aplikacji (art. 6 ust. 1 lit. b RODO).
+
 Dane analityczne i raporty o błędach przetwarzamy na podstawie prawnie uzasadnionego interesu, jakim jest utrzymanie i rozwój Aplikacji (art. 6 ust. 1 lit. f RODO).
 
 Wiadomości, które do nas wysyłasz, przetwarzamy, żeby na nie odpowiedzieć (art. 6 ust. 1 lit. f RODO).
 
 ## Twoje prawa
 
-Masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia, a także prawo sprzeciwu. Ponieważ dane analityczne nie są powiązane z Twoją tożsamością, w wiadomości podaj, czego dotyczy prośba, a postaramy się pomóc. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (uodo.gov.pl).
+Masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia, a także prawo sprzeciwu. Imię zmienisz, a połączenie zakończysz w Aplikacji (Profil › Formacja). Ponieważ dane analityczne nie są powiązane z Twoją tożsamością, w wiadomości podaj, czego dotyczy prośba, a postaramy się pomóc. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (uodo.gov.pl).
 
 ## Dzieci
 
