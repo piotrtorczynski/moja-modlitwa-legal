@@ -2,3 +2,7 @@ title: Moja Modlitwa
 description: Moja Modlitwa – codzienny towarzysz modlitwy na iOS i Androida
 lang: pl
 theme: jekyll-theme-primer
+url: https://piotrtorczynski.github.io
+baseurl: /moja-modlitwa-legal
+plugins:
+  - jekyll-sitemap
